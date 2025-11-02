@@ -41,7 +41,7 @@ INSTALLED_APPS = [
     'authService',
     "rest_framework",
     "corsheaders",
-    "tailwind"
+    "tailwind",
 ]
 
 MIDDLEWARE = [
